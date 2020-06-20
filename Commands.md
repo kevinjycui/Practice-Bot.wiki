@@ -1,19 +1,19 @@
 *When using a command with parameters, do not include the triangle <> brackets. e.g. if you wanted to get a random problem from DMOJ, you would do* `$random dmoj` *rather than* `$random <dmoj>`
 
-### General
+## General
  - `$help` Sends you a list of my commands (obviously)
  - `$suggest <suggestion>` Sends me a suggestion
  - `$ping` Checks my ping to the Discord server
-### Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG integration)
+## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
 
-#### Account
+### Account
  - `$login dmoj <token>` FOR DIRECT MESSAGING ONLY, logs you in using your DMOJ API token for problem submission
  - `$profile <user>` See a user's linked accounts
  - `$profile` See your linked accounts
  - `$whois <name>` Searches for a user on 4 online judges (DMOJ, Codeforces, AtCoder, WCIPEG) and GitHub
-#### Problems
+### Problems
  - `$submit <problem-code> <language> <script>` Submits to a problem on DMOJ (requires login)
  - `$submit ^ <language> <script>` Submits to the last DMOJ problem you got using the `$random` command (requires login)
  - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, or WCIPEG
@@ -24,17 +24,18 @@ Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [P
  - `$daily` Gets a random problem that updates every 24 hours (at midnight)
 #### Rating
  - `$updateRank` Gives you a role corresponding to your DMOJ rank across all servers (requires login)
-#### Contests
- - `$sub <#channel>` Subscribes a channel to contest notifications
+ - `$toggleRanks` Toggles whether or not DMOJ-based ranked roles are used in server (requires Manage Roles permission)
+### Contests
+ - `$sub <#channel>` Subscribes a channel to contest notifications (requires Manage Channels permission)
  - `$subd` Checks channels subscribed to contest notifications in a server
- - `$unsub <#channel>` Unsubscribes a channel to contest notifications
+ - `$unsub <#channel>` Unsubscribes a channel to contest notifications (requires Manage Channels permission)
  - `$contests` Gets a random upcoming contest from DMOJ, Codeforces, or AtCoder
  - `$contests <#>` Gets a number of random upcoming contests from DMOJ, Codeforces, or AtCoder
  - `$contests all` Gets all upcoming contests from DMOJ, Codeforces, and AtCoder
- ### Programming
+ ## Programming
  - `$run <language> <stdin> <script>` Runs a script in one of 72 languages! (200 calls allowed daily for everyone)
  - `$whatis <query>` Searches for something on WCIPEG Wiki or Wikipedia
- ### Fun
+ ## Fun
  - `$motivation` Sends you some (emotional) support 😊
  - `$tea <user>` Sends a user a cup of tea (a pointless point system)
  - `$tea` Checks how many cups of tea you have
