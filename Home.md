@@ -1,4 +1,4 @@
-Welcome to the Practice-Bot wiki!
+Welcome to the new Practice Bot wiki!
 
 ## Contents
 * [Commands](https://github.com/kevinjycui/Practice-Bot/wiki/Commands)
