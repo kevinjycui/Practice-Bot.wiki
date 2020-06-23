@@ -22,8 +22,9 @@ Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [P
  - `$random <online judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) within a specific point range
  - `$toggleRepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account)
  - `$daily` Gets a random problem that updates every 24 hours (at midnight)
-### Rating
+### Ratings and Names
  - `$toggleRanks` Toggles whether or not automatic DMOJ-based ranked roles are used in server (requires Manage Roles permission)
+ - `$toggleNicks` Toggles whether or not automatic DMOJ-based nicknames are used in server (requires Manage Nicknames permission)
 ### Contests
  - `$sub <#channel>` Subscribes a channel to contest notifications (requires Manage Channels permission)
  - `$subs` Checks channels subscribed to contest notifications in a server
