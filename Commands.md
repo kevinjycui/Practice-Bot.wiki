@@ -4,7 +4,7 @@
  - `$help` Sends you a list of my commands (obviously)
  - `$suggest <suggestion>` Sends me a suggestion
  - `$ping` Checks my ping to the Discord server
-## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG integration)
+## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
 
@@ -16,8 +16,8 @@ Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [P
 ### Problems
  - `$submit <problem-code> <language> <script>` Submits to a problem on DMOJ (requires login)
  - `$submit ^ <language> <script>` Submits to the last DMOJ problem you got using the `$random` command (requires login)
- - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, or WCIPEG
- - `$random <online judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG)
+ - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, WCIPEG, or CSES
+ - `$random <online judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
  - `$random <online judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) with a specific number of points
  - `$random <online judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) within a specific point range
  - `$toggleRepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account)
