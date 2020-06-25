@@ -4,7 +4,7 @@
  - `$help` Sends you a list of my commands (obviously)
  - `$suggest <suggestion>` Sends me a suggestion
  - `$ping` Checks my ping to the Discord server
- - `$setprefix <prefix> Changes the prefix for the server (requires Admin)
+ - `$setprefix <prefix>` Changes the prefix for the server (requires Admin)
 ## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
