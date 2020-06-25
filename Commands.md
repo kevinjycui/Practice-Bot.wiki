@@ -4,24 +4,41 @@
  - `$help` Sends you a list of my commands (obviously)
  - `$suggest <suggestion>` Sends me a suggestion
  - `$ping` Checks my ping to the Discord server
+ - `$setprefix <prefix> Changes the prefix for the server (requires Admin)
 ## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
 
 ### Account
  - `$login dmoj <token>` FOR DIRECT MESSAGING ONLY, logs you in using your DMOJ API token for problem submission
- - `$profile <user>` See a user's linked accounts
- - `$profile` See your linked accounts
+ - `$user <user>` See a user's linked accounts
+ - `$user` See your linked accounts
+
+*`$user` can also be called using `$u`*
+
  - `$whois <name>` Searches for a user on 4 online judges (DMOJ, Codeforces, AtCoder, WCIPEG) and GitHub
 ### Problems
  - `$submit <problem-code> <language> <script>` Submits to a problem on DMOJ (requires login)
  - `$submit ^ <language> <script>` Submits to the last DMOJ problem you got using the `$random` command (requires login)
+
+*`$submit` can also be called using `$s`*
+
  - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, WCIPEG, or CSES
  - `$random <online judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
  - `$random <online judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) with a specific number of points
  - `$random <online judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) within a specific point range
+
+*`$random` can also be called using `$r`*
+
  - `$toggleRepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account)
+ - `$problem <url>` Gets a detailed embed from a problem URL for sharing (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
+
+*`$problem` can also be called using `$p`*
+
  - `$daily` Gets a random problem that updates every 24 hours (at midnight)
+
+*`$daily` can also be called using `$d`*
+
 ### Ratings and Names
  - `$toggleRanks` Toggles whether or not automatic DMOJ-based ranked roles are used in server (requires Manage Roles permission)
  - `$toggleNicks` Toggles whether or not automatic DMOJ-based nicknames are used in server (requires Manage Nicknames permission)
@@ -32,6 +49,9 @@ Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [P
  - `$contests` Gets a random upcoming contest from DMOJ, Codeforces, or AtCoder
  - `$contests <#>` Gets a number of random upcoming contests from DMOJ, Codeforces, or AtCoder
  - `$contests all` Gets all upcoming contests from DMOJ, Codeforces, and AtCoder
+
+*`$contests` can also be called using `$c`*
+
  ## Programming
  - `$run <language> <stdin> <script>` Runs a script in one of 72 languages! (200 calls allowed daily for everyone)
  - `$whatis <query>` Searches for something on WCIPEG Wiki or Wikipedia
