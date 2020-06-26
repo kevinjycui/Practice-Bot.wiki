@@ -30,7 +30,7 @@ Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [P
 
 *`$random` can also be called using `$r`*
 
- - `$toggleRepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account)
+ - `$toggleRepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ)
  - `$problem <url>` Gets a detailed embed from a problem URL for sharing (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
 
 *`$problem` can also be called using `$p`*
