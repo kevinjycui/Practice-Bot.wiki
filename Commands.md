@@ -9,6 +9,8 @@
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
 
+ - `$oj <online judge>` Gets information about an online judge (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
+
 ### Account
  - `$login dmoj <token>` FOR DIRECT MESSAGING ONLY, logs you in using your DMOJ API token for problem submission
  - `$user <user>` See a user's linked accounts
