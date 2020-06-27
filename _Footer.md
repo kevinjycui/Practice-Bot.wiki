@@ -1,1 +1,1 @@
-Practice Bot © Copyright 2020 Kevin Cui
+Practice Bot is fully open source licensed under the GNU General Public License v3.0
