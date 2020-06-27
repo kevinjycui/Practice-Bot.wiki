@@ -1,5 +1,11 @@
 *When using a command with parameters, do not include the triangle <> brackets. e.g. if you wanted to get a random problem from DMOJ, you would do* `$random dmoj` *rather than* `$random <dmoj>`
 
+If a command is not working it may be that the bot is missing [permissions](https://github.com/kevinjycui/Practice-Bot/wiki/Permissions)
+
+See the [quick start](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start) to get started.
+
+See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moderation) for server admins and moderators
+
 ## General
  - `$help` Sends you a list of my commands (obviously)
  - `$suggest <suggestion>` Sends me a suggestion
