@@ -1,5 +1,7 @@
 *When using a command with parameters, do not include the triangle <> brackets. e.g. if you wanted to get a random problem from DMOJ, you would do* `$random dmoj` *rather than* `$random <dmoj>`
 
+*Practice Bot uses Embed Links in many of its commands. Ensure that the Embed Links permission is set to on for Practice Bot
+
 ## General
  - `$help` Sends you a list of my commands (obviously)
  - `$suggest <suggestion>` Sends me a suggestion
