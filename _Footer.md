@@ -1,1 +1,1 @@
-Practice Bot is fully open source licensed under the GNU General Public License v3.0
+Practice Bot is fully open source and licensed under the GNU General Public License v3.0
