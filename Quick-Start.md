@@ -1,4 +1,4 @@
-Hello! Thank you for inviting Practice Bot to your server! To begin, let's link your Discord account to your DMOJ account.
+Hello! Thank you for inviting Practice Bot to your server! To begin, let's link your Discord account to your DMOJ and Codeforces accounta.
  
 ![Step 1](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step1.PNG)
 
