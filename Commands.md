@@ -17,8 +17,15 @@ Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [P
 
  - `$oj <online judge>` Gets information about an online judge (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
 
+### Authentication
+
+Authentication commands are limited to direct messaging only for security reasons
+
+ - `$connect dmoj <dmoj-api-token>` Connects your Discord account to your DMOJ account. Enables submission to DMOJ problems.
+ - `$connect cf <codeforces-handle>` Initialises a session to connect your Discord account to your Codeforces account. Further instructions are given after the command is called.
+ - `$disconnect <account>` Disconnects an account from your Discord account (DMOJ or Codeforces)
+
 ### Account
- - `$login dmoj <token>` FOR DIRECT MESSAGING ONLY, logs you in using your DMOJ API token for problem submission
  - `$user <user>` See a user's linked accounts
  - `$user` See your linked accounts
 
@@ -38,7 +45,7 @@ Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [P
 
 *`$random` can also be called using `$r`*
 
- - `$toggleRepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ)
+ - `$togglerepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ)
  - `$problem <url>` Gets a detailed embed from a problem URL for sharing (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
 
 *`$problem` can also be called using `$p`*
@@ -48,8 +55,7 @@ Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [P
 *`$daily` can also be called using `$d`*
 
 ### Ratings and Names
- - `$toggleRanks` Toggles whether or not automatic DMOJ-based ranked roles are used in server (requires Manage Roles permission)
- - `$toggleNicks` Toggles whether or not automatic DMOJ-based nicknames are used in server (requires Manage Nicknames permission)
+ - `$togglesync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or `OFF` to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
 ### Contests
  - `$sub <#channel>` Subscribes a channel to contest notifications (requires Manage Channels permission)
  - `$subs` Checks channels subscribed to contest notifications in a server
