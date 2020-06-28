@@ -2,6 +2,11 @@ Hello! Thank you for inviting Practice Bot to your server! To begin, let's link 
  
 ![Step 1](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step1.PNG)
 
+#### Contents
+ * [Connecting to DMOJ](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#connecting-to-dmoj)
+ * [Connecting to Codeforces](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#connecting-to-codeforces)
+ * [Using the bot](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#using-the-bot)
+
 ## Connecting to DMOJ
 
 Go to [https://dmoj.ca/edit/profile/](https://dmoj.ca/edit/profile/) and find the **API Token**. Hit Generate or Regenerate to get your token. This way, you can log in to Practice Bot and connect your DMOJ account to Discord. Do not share this token with anyone! 
