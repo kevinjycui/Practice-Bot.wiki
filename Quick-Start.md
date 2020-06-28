@@ -24,7 +24,7 @@ The bot will instruct you to submit to any public problem with the token as a co
 
 ![Step 14](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step14.png)
 
-Finally, go back to your direct message and validate that you have sent the submission.
+Finally, go back to your direct message and validate that you have sent the submission (you do not have to wait for your submission to go out of the queue).
 
 ![Step 16](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step16.png)
 
