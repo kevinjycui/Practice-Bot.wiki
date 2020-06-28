@@ -1,4 +1,4 @@
-Welcome to the new Practice Bot wiki!
+Welcome to the Practice Bot wiki!
 
 ## Pages
 * [Commands](https://github.com/kevinjycui/Practice-Bot/wiki/Commands)
