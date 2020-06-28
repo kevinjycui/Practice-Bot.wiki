@@ -12,6 +12,18 @@ Using your API token, login to Practice Bot **through a direct message**. You ca
 
 ![Step 2](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step2.PNG)
 
+If you also have a Codeforces account, you can connect to that too.
+
+![Step 15](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step15.png)
+
+The bot will instruct you to submit to any public problem with the token as a comment in your code (the status of the problem does not matter). Go to a problem and submit a solution with the token (do this within 1 minute of calling the connect command).
+
+![Step 14](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step14.png)
+
+Finally, go back to your direct message and validate that you have sent the submission.
+
+![Step 16](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step16.png)
+
 Now, go back to the server and try out the random command. This will get you any problem from DMOJ, Codeforces, AtCoder, or WCIPEG!
 
 ![Step 3](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step3.PNG)
