@@ -55,7 +55,7 @@ Authentication commands are limited to direct messaging only for security reason
 *`$daily` can also be called using `$d`*
 
 ### Ratings and Names
- - `$togglesync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or `OFF` to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
+ - `$togglesync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
 ### Contests
  - `$sub <#channel>` Subscribes a channel to contest notifications (requires Manage Channels permission)
  - `$subs` Checks channels subscribed to contest notifications in a server
