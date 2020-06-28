@@ -40,7 +40,7 @@ Use parameters to filter for certain types of problems!
 
 If you logged in, you can use the togglerepeat command to get only problems that you have not completed (DMOJ and Codeforces only).
 
-![Step 5](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step5.PNG)
+![Step 5](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step5.png)
 
 Try submitting to a problem (DMOJ only).
 
