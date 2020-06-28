@@ -10,7 +10,8 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
  - `$help` Sends you a list of my commands (obviously)
  - `$suggest <suggestion>` Sends me a suggestion
  - `$ping` Checks my ping to the Discord server
- - `$setprefix <prefix>` Changes the prefix of the server (requires Admin)
+ - `$setprefix <prefix>` Changes the prefix of the server (requires Manage Server permission)
+ - `$togglejoin` Toggles whether or not members not in the bot database receive a direct message containing login instructions upon joining the server (requires Administrator permission)
 ## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
