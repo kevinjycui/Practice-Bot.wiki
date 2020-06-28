@@ -2,7 +2,7 @@ Hello! Thank you for inviting Practice Bot to your server! To begin, let's link 
  
 ![Step 1](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step1.PNG)
 
-#### Contents
+## Contents
  * [Connecting to DMOJ](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#connecting-to-dmoj)
  * [Connecting to Codeforces](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#connecting-to-codeforces)
  * [Using the bot](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#using-the-bot)
