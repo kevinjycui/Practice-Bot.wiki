@@ -2,6 +2,8 @@ Hello! Thank you for inviting Practice Bot to your server! To begin, let's link 
  
 ![Step 1](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step1.PNG)
 
+## Connectiong to DMOJ
+
 Go to [https://dmoj.ca/edit/profile/](https://dmoj.ca/edit/profile/) and find the **API Token**. Hit Generate or Regenerate to get your token. This way, you can log in to Practice Bot and connect your DMOJ account to Discord. Do not share this token with anyone! 
 
 ![Token](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step13.PNG)
@@ -12,7 +14,9 @@ Using your API token, login to Practice Bot **through a direct message**. You ca
 
 ![Step 2](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step2.PNG)
 
-If you also have a Codeforces account, you can connect to that too.
+## Connectiong to Codeforces
+
+If you have a Codeforces account, you can connect to that too.
 
 ![Step 15](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step15.png)
 
@@ -24,7 +28,9 @@ Finally, go back to your direct message and validate that you have sent the subm
 
 ![Step 16](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step16.png)
 
-Now, go back to the server and try out the random command. This will get you any problem from DMOJ, Codeforces, AtCoder, or WCIPEG!
+## Using the bot
+
+Now, go back to the server and try out the random command. This will get you any problem from DMOJ, Codeforces, AtCoder, WCIPEG, or CSES!
 
 ![Step 3](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step3.PNG)
 
@@ -32,7 +38,7 @@ Use parameters to filter for certain types of problems!
 
 ![Step 4](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step4.PNG)
 
-If you logged in, you can use the toggleRepeat command to get only problems that you have not completed (DMOJ only).
+If you logged in, you can use the togglerepeat command to get only problems that you have not completed (DMOJ and Codeforces only).
 
 ![Step 5](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step5.PNG)
 
