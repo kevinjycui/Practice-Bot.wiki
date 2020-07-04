@@ -24,7 +24,7 @@ Authentication commands are limited to direct messaging only for security reason
 
  - `$connect dmoj <dmoj-api-token>` Connects your Discord account to your DMOJ account. Enables submission to DMOJ problems.
  - `$connect cf <codeforces-handle>` Initialises a session to connect your Discord account to your Codeforces account. Further instructions are given after the command is called.
- - `$disconnect <account>` Disconnects an account from your Discord account (DMOJ or Codeforces)
+ - `$disconnect <online-judge>` Disconnects an account from your Discord account (DMOJ or Codeforces)
 
 ### Account
  - `$user <user>` See a user's linked accounts
