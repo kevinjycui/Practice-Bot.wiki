@@ -12,11 +12,11 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
  - `$ping` Checks my ping to the Discord server
  - `$setprefix <prefix>` Changes the prefix of the server (requires Manage Server permission)
  - `$togglejoin` Toggles whether or not members not in the bot database receive a direct message containing login instructions upon joining the server (requires Administrator permission)
-## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES integration)
+## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, Szkopuł integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
 
- - `$oj <online judge>` Gets information about an online judge (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
+ - `$oj <online judge>` Gets information about an online judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
 
 ### Authentication
 
@@ -39,15 +39,15 @@ Authentication commands are limited to direct messaging only for security reason
 
 *`$submit` can also be called using `$s`*
 
- - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, WCIPEG, or CSES
- - `$random <online judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
+ - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł
+ - `$random <online judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
  - `$random <online judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) with a specific number of points
  - `$random <online judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) within a specific point range
 
 *`$random` can also be called using `$r`*
 
  - `$togglerepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ)
- - `$problem <url>` Gets a detailed embed from a problem URL for sharing (DMOJ, Codeforces, AtCoder, WCIPEG, or CSES)
+ - `$problem <url>` Gets a detailed embed from a problem URL for sharing (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
 
 *`$problem` can also be called using `$p`*
 
