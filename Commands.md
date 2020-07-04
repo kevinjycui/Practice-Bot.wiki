@@ -27,14 +27,14 @@ Authentication commands are limited to direct messaging only for security reason
  - `$disconnect <online-judge>` Disconnects an account from your Discord account (DMOJ or Codeforces)
 
 ### Account
- - `$user <user>` See a user's linked accounts
+ - `$user <@user>` See a user's linked accounts
  - `$user` See your linked accounts
 
 *`$user` can also be called using `$u`*
 
- - `$togglecountry <country-name>` Sets the country that you are displayed as
- - `$togglecountry <iso>` Sets the country that you are displayed as
- - `$whois <name>` Searches for a user on 4 online judges (DMOJ, Codeforces, AtCoder, WCIPEG) and GitHub
+ - `$togglecountry <country-name>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
+ - `$togglecountry <iso>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
+
 ### Problems
  - `$submit <problem-code> <language> <script>` Submits to a problem on DMOJ (requires login)
  - `$submit ^ <language> <script>` Submits to the last DMOJ problem you got using the `$random` command (requires login)
@@ -75,6 +75,6 @@ Authentication commands are limited to direct messaging only for security reason
  - `$whatis <query>` Searches for something on WCIPEG Wiki or Wikipedia
  ## Fun
  - `$motivation` Sends you some (emotional) support 😊
- - `$tea <user>` Sends a user a cup of tea (a pointless point system)
+ - `$tea <@user>` Sends a user a cup of tea (a pointless point system)
  - `$tea` Checks how many cups of tea you have
  - `$cat` Gets a random cat image
