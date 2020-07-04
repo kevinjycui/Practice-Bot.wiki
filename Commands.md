@@ -32,6 +32,8 @@ Authentication commands are limited to direct messaging only for security reason
 
 *`$user` can also be called using `$u`*
 
+ - `$togglecountry <country-name>` Sets the country that you are displayed as
+ - `$togglecountry <iso>` Sets the country that you are displayed as
  - `$whois <name>` Searches for a user on 4 online judges (DMOJ, Codeforces, AtCoder, WCIPEG) and GitHub
 ### Problems
  - `$submit <problem-code> <language> <script>` Submits to a problem on DMOJ (requires login)
@@ -40,9 +42,9 @@ Authentication commands are limited to direct messaging only for security reason
 *`$submit` can also be called using `$s`*
 
  - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł
- - `$random <online judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
- - `$random <online judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) with a specific number of points
- - `$random <online judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) within a specific point range
+ - `$random <online-judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
+ - `$random <online-judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) with a specific number of points
+ - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) within a specific point range
 
 *`$random` can also be called using `$r`*
 
@@ -64,6 +66,7 @@ Authentication commands are limited to direct messaging only for security reason
  - `$contests` Gets a random upcoming contest from DMOJ, Codeforces, or AtCoder
  - `$contests <#>` Gets a number of random upcoming contests from DMOJ, Codeforces, or AtCoder
  - `$contests all` Gets all upcoming contests from DMOJ, Codeforces, and AtCoder
+ - `$contests <online-judge>` Gets all upcoming contests from either DMOJ, Codeforces, or AtCoder
 
 *`$contests` can also be called using `$c`*
 
