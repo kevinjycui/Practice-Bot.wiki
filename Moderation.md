@@ -4,7 +4,7 @@ First off is setting the ranking and nickname system. As of now, automatic ranke
 
 ![](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step12.png)
 
-Furthermore, you may want to set up one or more contest notification channels. Simple use the `$sub <#channel>` command to do so. You can then use the `$subs` command to see all contest notification channels in the server. Note that subscribing channels to contest notifications requires the Manage Channels command.
+Furthermore, you may want to set up one or more contest notification channels. Simply use the `$sub <#channel>` command to do so. You can then use the `$subs` command to see all contest notification channels in the server. Note that subscribing channels to contest notifications requires the Manage Channels command.
 
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step9.png)
 
