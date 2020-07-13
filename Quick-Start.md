@@ -63,4 +63,4 @@ If your code is too long to fit in a Discord message, upload the file directly i
 
 ![Step 7](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step7.PNG)
 
-That's all the basics to Practice Bot! Check out the commands for a list of everything you can do. Have fun practicing!
+That's all the basics to Practice Bot! Check out [the commands](https://github.com/kevinjycui/Practice-Bot/wiki/Commands) for a list of everything you can do. Have fun practicing!
