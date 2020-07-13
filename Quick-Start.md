@@ -9,7 +9,7 @@ Hello! Thank you for inviting Practice Bot to your server! To begin, let's link 
 
 ## Enable Direct Messaging for Authentication
 
-First, ensure direct messaging is enabled. On Discord, you can go to User **Settings -> Privacy & Safety -> Allow direct messages from server members.**
+First, ensure direct messaging is enabled. On Discord, you can go to **User Settings -> Privacy & Safety -> Allow direct messages from server members.**
 
 ![Step 0](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step0.png)
 
