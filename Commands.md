@@ -30,7 +30,7 @@ Authentication commands are limited to direct messaging only for security reason
  - `$user <@user>` See a user's linked accounts
  - `$user` See your linked accounts
 
-*`$user` can also be called using `$u`*
+> *`$user` can also be called using `$u`*
 
  - `$togglecountry <country-name>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
  - `$togglecountry <iso>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
@@ -39,23 +39,23 @@ Authentication commands are limited to direct messaging only for security reason
  - `$submit <problem-code> <language> <script>` Submits to a problem on DMOJ (requires login)
  - `$submit ^ <language> <script>` Submits to the last DMOJ problem you got using the `$random` command (requires login)
 
-*`$submit` can also be called using `$s`*
+> *`$submit` can also be called using `$s`*
 
  - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł
  - `$random <online-judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
  - `$random <online-judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) with a specific number of points
  - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) within a specific point range
 
-*`$random` can also be called using `$r`*
+> *`$random` can also be called using `$r`*
 
  - `$togglerepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ)
  - `$problem <url>` Gets a detailed embed from a problem URL for sharing (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
 
-*`$problem` can also be called using `$p`*
+> *`$problem` can also be called using `$p`*
 
  - `$daily` Gets a random problem that updates every 24 hours (at midnight)
 
-*`$daily` can also be called using `$d`*
+> *`$daily` can also be called using `$d`*
 
 ### Ratings and Names
  - `$togglesync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
@@ -68,7 +68,7 @@ Authentication commands are limited to direct messaging only for security reason
  - `$contests all` Gets all upcoming contests from DMOJ, Codeforces, and AtCoder
  - `$contests <online-judge>` Gets all upcoming contests from either DMOJ, Codeforces, or AtCoder
 
-*`$contests` can also be called using `$c`*
+> *`$contests` can also be called using `$c`*
 
  ## Programming
  - `$run <language> <stdin> <script>` Runs a script in one of 72 languages! (200 calls allowed daily for everyone)
