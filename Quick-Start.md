@@ -21,13 +21,13 @@ Go to [https://dmoj.ca/edit/profile/](https://dmoj.ca/edit/profile/) and find th
 
 > _For your security, Practice Bot will NOT save your token, and it may be lost when the bot's cache is reset. However, once you log in once, your Discord is linked to your DMOJ account, and you will only need to log in again to submit problems. Besides submitting to problems on DMOJ, logging in allows you to find problems that you haven't solved yet, automatically assigns you a role based on your DMOJ rating, and allows others to easily find your DMOJ account._
 
-Using your API token, send the following command to the bot **through a direct message** (ensure direct messaging is allowed). You can delete this message once you've logged in for your security.
+Using your API token, send the following command to the bot **through a direct message** ([ensure direct messaging is allowed](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#enable-direct-messaging-for-authentication)). You can delete this message once you've logged in for your security.
 
 ![Step 2](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/step2.PNG)
 
 ## Connecting to Codeforces
 
-If you have a Codeforces account, you can connect to that too. Send the following command to the bot **through a direct message** (ensure direct messaging is allowed).
+If you have a Codeforces account, you can connect to that too. Send the following command to the bot **through a direct message** ([ensure direct messaging is allowed](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#enable-direct-messaging-for-authentication)).
 
 ![Step 15](https://github.com/kevinjycui/Practice-Bot/blob/master/static/step15.png)
 
