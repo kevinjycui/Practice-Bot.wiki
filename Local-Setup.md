@@ -51,3 +51,10 @@ Once that's all done and good, deploy the bot
 ```sh
 (env) $ python3 bot.py
 ```
+Congratulations! The bot has been deployed. If all went well, it should display the following message once it goes online:
+```sh
+Logged in as
+Practice Bot
+bot_id
+------
+```
