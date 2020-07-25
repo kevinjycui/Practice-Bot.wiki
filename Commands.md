@@ -48,7 +48,7 @@ Authentication commands are limited to direct messaging only for security reason
 
 > *`$random` can also be called using `$r`*
 
- - `$togglerepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ)
+ - `$togglerepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ and Codeforces)
  - `$togglesuggest` Toggles whether or not you want personalised suggested problems when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ and Codeforces)
 
 ### Ratings and Names
