@@ -54,9 +54,9 @@ Authentication commands are limited to direct messaging only for security reason
 ### Ratings and Names
  - `$togglesync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
 ### Contests
- - `$sub <#channel>` Subscribes a channel to contest notifications (requires Manage Channels permission)
+ - `$sub <#channel>` Subscribes a channel to contest notifications, leave channel blank to sub current channel (requires Manage Channels permission)
  - `$subs` Checks channels subscribed to contest notifications in a server
- - `$unsub <#channel>` Unsubscribes a channel to contest notifications (requires Manage Channels permission)
+ - `$unsub <#channel>` Unsubscribes a channel to contest notifications, leave channel blank to unsub current channel (requires Manage Channels permission)
  - `$contests` Gets a random upcoming contest from DMOJ, Codeforces, or AtCoder
  - `$contests <#>` Gets a number of random upcoming contests from DMOJ, Codeforces, or AtCoder
  - `$contests all` Gets all upcoming contests from DMOJ, Codeforces, and AtCoder
