@@ -49,13 +49,7 @@ Authentication commands are limited to direct messaging only for security reason
 > *`$random` can also be called using `$r`*
 
  - `$togglerepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ)
- - `$problem <url>` Gets a detailed embed from a problem URL for sharing (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
-
-> *`$problem` can also be called using `$p`*
-
- - `$daily` Gets a random problem that updates every 24 hours (at midnight)
-
-> *`$daily` can also be called using `$d`*
+ - `$togglesuggest` Toggles whether or not you want personalised suggested problems when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ and Codeforces)
 
 ### Ratings and Names
  - `$togglesync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
