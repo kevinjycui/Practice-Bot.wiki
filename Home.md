@@ -5,6 +5,7 @@ Welcome to the Practice Bot wiki!
 * [Quick Start](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start)
 * [Moderation](https://github.com/kevinjycui/Practice-Bot/wiki/Moderation)
 * [Permissions](https://github.com/kevinjycui/Practice-Bot/wiki/Permissions)
+* [Local Setup](https://github.com/kevinjycui/Practice-Bot/wiki/Local-Setup)
 * [Information on Data Collection & Infrastructure](https://github.com/kevinjycui/Practice-Bot/wiki/Information-on-Data-Collection-&-Infrastructure)
 
 # Practice-Bot
