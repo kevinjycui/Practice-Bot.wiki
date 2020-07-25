@@ -2,9 +2,10 @@ Welcome to the Practice Bot wiki!
 
 ## Pages
 * [Commands](https://github.com/kevinjycui/Practice-Bot/wiki/Commands)
+* [Quick Start](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start)
 * [Moderation](https://github.com/kevinjycui/Practice-Bot/wiki/Moderation)
 * [Permissions](https://github.com/kevinjycui/Practice-Bot/wiki/Permissions)
-* [Quick Start](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start)
+* [Information on Data Collection & Infrastructure](https://github.com/kevinjycui/Practice-Bot/wiki/Information-on-Data-Collection-&-Infrastructure)
 
 # Practice-Bot
 The all-competitive-programming-purpose Discord bot!
