@@ -58,3 +58,4 @@ Practice Bot
 bot_id
 ------
 ```
+Terminate the bot using a Keyboard Escape (`Ctrl+C`).
