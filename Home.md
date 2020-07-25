@@ -29,14 +29,14 @@ Support this bot by voting for it [here](https://top.gg/bot/691416325557452861/v
 [Full list of commands here](https://github.com/kevinjycui/Practice-Bot/wiki/Commands)
 
 ## Online Judges
-| | Random Problems | Contest Notifications | Rating Roles | Account Link | Submission |
+| | Random Problems | Suggested Problems | Contest Notifications | Rating Roles | Account Link | Submission |
 |---|---|---|---|---|---|
-| DMOJ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Codeforces | ✔ | ✔ | ✔ | ✔ | ❌ |
-| AtCoder | ✔ | ✔ | ❌ | ❌ | ❌ |
-| WCIPEG | ✔ | ➖ | ❌ | ❌ | ❌ |
-| CSES | ✔ | ➖ | ➖ | ❌ | ❌ |
-| Szkopuł | ✔ | ❌ | ❌ | ❌ | ❌ |
+| DMOJ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Codeforces | ✔ | ✔ | ✔ | ✔ | ✔ | ❌ |
+| AtCoder | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ |
+| WCIPEG | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| CSES | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Szkopuł | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
 ## Tools
  - discord.py
