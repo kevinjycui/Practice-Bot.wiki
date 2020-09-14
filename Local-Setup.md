@@ -1,6 +1,6 @@
 Local setup of Practice Bot is a simple process, and if you are already familiar with the tools used, it may be even easier. If you require any clarifications in setting up the bot, feel free to send me an email at [me@kevincui.dev](mailto:me@kevincui.dev).
 
-Note that the following instructions are for Unix shell only.
+Note that the following instructions are for Unix/Linux only.
 
 ### Install prerequisites
 Start by installing the prerequisites
@@ -60,4 +60,4 @@ Practice Bot
 bot_id
 ------
 ```
-Terminate the bot using a Keyboard Escape `Ctrl+C`.
+Terminate the bot using a Keyboard Escape `Ctrl+C` (`Cmd+C` for MacOS).
