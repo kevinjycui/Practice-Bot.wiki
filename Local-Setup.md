@@ -42,6 +42,8 @@ Copy the configuration file
 ```
 Now, open `config.yaml` and modify the values using your preferred text editor.
 
+One of the value that you will need to add is the `bot_token`. You will have to [create a bot account with the Discord Developer Portal](https://discordpy.readthedocs.io/en/latest/discord.html).
+
 Once that is complete, open `backend.py` in your preferred text editor and uncomment the `make_db` function
 Then, run the following to setup the database:
 ```sh
