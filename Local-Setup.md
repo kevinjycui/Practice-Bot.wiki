@@ -40,7 +40,7 @@ Copy the configuration file
 ```sh
 (env) $ cp example_config.yml config.yml
 ```
-Now, open `config.yaml` and modify the values using your preferred text editor.
+Now, open `config.yml` and modify the values using your preferred text editor.
 
 One of the values that you will need to add is `bot_token`. You will have to [create a bot account with the Discord Developer Portal](https://discordpy.readthedocs.io/en/latest/discord.html) to obtain this.
 
