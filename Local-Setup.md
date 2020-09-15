@@ -38,7 +38,7 @@ Install the Python dependencies
 ### Configuring bot
 Copy the configuration file
 ```sh
-(env) $ cp example_config.yaml config.yaml
+(env) $ cp example_config.yml config.yml
 ```
 Now, open `config.yaml` and modify the values using your preferred text editor.
 
