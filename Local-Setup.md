@@ -42,10 +42,10 @@ Copy the configuration file
 ```
 Now, open `config.yaml` and modify the values using your preferred text editor.
 
-One of the values that you will need to add is the `bot_token`. You will have to [create a bot account with the Discord Developer Portal](https://discordpy.readthedocs.io/en/latest/discord.html).
+One of the values that you will need to add is `bot_token`. You will have to [create a bot account with the Discord Developer Portal](https://discordpy.readthedocs.io/en/latest/discord.html) to obtain this.
 
 Once that is complete, open `backend.py` in your preferred text editor and uncomment the `make_db` function
-Then, run the following to setup the database:
+Then, run the following to set up the database:
 ```sh
 (env) $ python3 -c 'import backend; backend.make_db()'
 ```
@@ -60,4 +60,4 @@ Practice Bot
 bot_id
 ------
 ```
-Terminate the bot using a Keyboard Escape `Ctrl+C` (`Cmd+C` for MacOS).
+Terminate the bot using a Keyboard Escape `Ctrl+C` (`Cmd+C` for macOS).
