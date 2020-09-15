@@ -18,7 +18,7 @@ mariadb> GRANT ALL PRIVILEGES ON practice.* to 'root'@'localhost' IDENTIFIED BY 
 mariadb> exit
 ```
 
-### Installing prerequisites
+### Install requirements
 Though not required, it is strongly recommended to create a virtual environment to keep your modules separate from your system package manager.
 ```sh
 $ python3 -m venv env
