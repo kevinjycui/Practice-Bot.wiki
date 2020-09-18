@@ -47,7 +47,7 @@ One of the values that you will need to add is `bot: token`. You will have to [c
 Once that is complete, open `connector.py` in your preferred text editor and uncomment the `make_db` function
 Then, run the following to set up the database:
 ```sh
-(env) $ python3 -c 'import backend; backend.make_db()'
+(env) $ python3 -c 'import connector; connector.make_db()'
 ```
 Once that's all done and good, deploy the bot
 ```sh
