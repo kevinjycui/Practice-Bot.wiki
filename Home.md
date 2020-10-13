@@ -22,7 +22,15 @@ Discord to DMOJ/Codeforces/AtCoder/WCIPEG/CSES/Szkopuł integration. Handles pro
 
 Support this bot by voting for it [here](https://top.gg/bot/691416325557452861/vote)
 
-## What's New [BETA]
+## What's New 
+
+### September 2020 \[BETA\]
+ * Improved contest display
+
+### August 2020
+ * Removed support for WCIPEG
+
+### July 2020
  * Added connection support for Codeforces
  * Added problem support for Szkopuł
  * Added suggested problems
@@ -37,9 +45,11 @@ Support this bot by voting for it [here](https://top.gg/bot/691416325557452861/v
 | DMOJ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Codeforces | ✔ | ✔ | ✔ | ✔ | ✔ | ❌ |
 | AtCoder | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ |
-| WCIPEG | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | CSES | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Szkopuł | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| ~~WCIPEG~~* |  |  |  |  |  |  |
+
+**Support for WCIPEG has been discontinued as [PEG Judge shut down at the end of July 2020](https://wcipeg.com/announcement/9383)*
 
 ## Tools
  - discord.py
@@ -51,7 +61,10 @@ Support this bot by voting for it [here](https://top.gg/bot/691416325557452861/v
  - [CSES](https://cses.fi/)
  - [Szkopuł](https://szkopul.edu.pl/)
 
- *Not affiliated with DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł. Sites are only used as tools for this bot.
+ **Not affiliated with DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł. Sites are only used as tools for this bot.*
+
+## Contributions
+Contributions are welcomed and encouraged!
 
 ## Icon
-![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/logo.png)
+![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/spookLogo.png)
