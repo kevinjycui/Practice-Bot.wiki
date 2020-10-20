@@ -12,6 +12,9 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
  - `$ping` Checks my ping to the Discord server
  - `$setprefix <prefix>` Changes the prefix of the server (requires Manage Server permission)
  - `$togglejoin` Toggles whether or not members not in the bot database receive a direct message containing login instructions upon joining the server (requires Administrator permission)
+
+> *`$togglejoin` can also be called using `$tj`*
+
 ## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, Szkopuł integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
@@ -24,7 +27,12 @@ Authentication commands are limited to direct messaging only for security reason
 
  - `$connect dmoj <dmoj-api-token>` Connects your Discord account to your DMOJ account. Enables submission to DMOJ problems.
  - `$connect cf <codeforces-handle>` Initialises a session to connect your Discord account to your Codeforces account. Further instructions are given after the command is called.
+
+> *`$connect` can also be called using `$cn`*
+
  - `$disconnect <online-judge>` Disconnects an account from your Discord account (DMOJ or Codeforces)
+
+> *`$disconnect` can also be called using `$dc`*
 
 ### Account
  - `$user <@user>` See a user's linked accounts
@@ -32,8 +40,8 @@ Authentication commands are limited to direct messaging only for security reason
 
 > *`$user` can also be called using `$u`*
 
- - `$togglecountry <country-name>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
- - `$togglecountry <iso>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
+ - `$setcountry <country-name>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
+ - `$setcountry <iso>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
 
 ### Problems
  - `$submit <problem-code> <language> <script>` Submits to a problem on DMOJ (requires login)
@@ -49,10 +57,18 @@ Authentication commands are limited to direct messaging only for security reason
 > *`$random` can also be called using `$r`*
 
  - `$togglerepeat` Toggles whether or not you want problems that you have already solved when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ and Codeforces)
+
+> *`$togglerepeat` can also be called using `$tr`*
+
  - `$togglesuggest` Toggles whether or not you want personalised suggested problems when performing a `$random` command (requires at least 1 linked account, currently only supported for DMOJ and Codeforces)
 
+> *`$togglesuggest` can also be called using `$ts`*
+
 ### Ratings and Names
- - `$togglesync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
+ - `$setsync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
+
+> *`$setsync` can also be called using `$ss`*
+
 ### Contests
  - `$sub <#channel>` Subscribes a channel to contest notifications, leave channel blank to sub current channel (requires Manage Channels permission)
  - `$subs` Checks channels subscribed to contest notifications in a server
