@@ -49,6 +49,19 @@ Then, run the following to set up the database:
 ```sh
 (env) $ python3 -c 'import connector; connector.make_db()'
 ```
+This should throw some errors. You can ignore these.
+```sh
+/home/kevin/Practice-Bot/env/lib/python3.8/site-packages/pymysql/cursors.py:170: Warning: (1051, "Unknown table 'practice.servers'")
+  result = self._query(query)
+/home/kevin/Practice-Bot/env/lib/python3.8/site-packages/pymysql/cursors.py:170: Warning: (1051, "Unknown table 'practice.subscriptions_contests'")
+  result = self._query(query)
+/home/kevin/Practice-Bot/env/lib/python3.8/site-packages/pymysql/cursors.py:170: Warning: (1051, "Unknown table 'practice.users'")
+  result = self._query(query)
+Tables:
+servers
+subscriptions_contests
+users
+```
 Once that's all done and good, deploy the bot
 ```sh
 (env) $ python3 bot.py
