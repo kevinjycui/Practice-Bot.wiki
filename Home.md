@@ -67,4 +67,4 @@ Support this bot by voting for it [here](https://top.gg/bot/691416325557452861/v
 Contributions are welcomed and encouraged!
 
 ## Icon
-![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/spookLogo.png)
+![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/icon.png)
