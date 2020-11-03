@@ -19,7 +19,7 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
 
 Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
 
- - `$oj <online-judge>` Gets information about an online judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
+ - `$oj <online-judge>` Gets status information about an online judge (DMOJ, Codeforces, AtCoder, CSES, or Szkopuł)
 
 ### Authentication
 
