@@ -35,10 +35,14 @@ Authentication commands are limited to direct messaging only for security reason
 > *`$disconnect` can also be called using `$dc`*
 
 ### Account
- - `$user <@user>` See a user's linked accounts
- - `$user` See your linked accounts
+ - `$user <@user>` See information about a user
+ - `$user` See information about yourself
 
 > *`$user` can also be called using `$u`*
+
+ - `$serverinfo` See information about the server
+
+> *`$serverinfo` can also be called using `$si`*
 
  - `$setcountry <country-name>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
  - `$setcountry <iso>` Sets the country that you are displayed as (this is done automatically if you connect your Codeforces account)
@@ -65,7 +69,9 @@ Authentication commands are limited to direct messaging only for security reason
 > *`$togglesuggest` can also be called using `$ts`*
 
 ### Ratings and Names
- - `$setsync <sync-source>` Toggles what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
+ - `$setsync <sync-source>` Sets what source ranked roles and nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
+ - `$setsync <sync-source> nick` Sets what source nicknames are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
+ - `$setsync <sync-source> role` Sets what source ranked roles are used in server (DMOJ, Codeforces, or OFF to turn automatic roles and nicknames off) (requires Manage Roles and Manage Nicknames permission)
 
 > *`$setsync` can also be called using `$ss`*
 
