@@ -15,11 +15,11 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
 
 > *`$togglejoin` can also be called using `$tj`*
 
-## Online Judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, Szkopuł integration)
+## Online Judge (DMOJ, Codeforces, AtCoder, Leetcode, CSES, Szkopuł integration)
 
-Notice: Starting from July 31, 2020 support for WCIPEG may be discontinued as [PEG Judge will shut down at the end of July](https://wcipeg.com/announcement/9383)
+Notice: Starting from July 31, 2020 support for WCIPEG has be discontinued as [PEG Judge shut down at the end of July 2020](https://wcipeg.com/announcement/9383)
 
- - `$oj <online-judge>` Gets status information about an online judge (DMOJ, Codeforces, AtCoder, CSES, or Szkopuł)
+ - `$oj <online-judge>` Gets status information about an online judge (DMOJ, Codeforces, AtCoder, Leetcode, CSES, or Szkopuł)
 
 ### Authentication
 
@@ -53,10 +53,10 @@ Authentication commands are limited to direct messaging only for security reason
 
 > *`$submit` can also be called using `$s`*
 
- - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł
- - `$random <online-judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł)
- - `$random <online-judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) with a specific number of points
- - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, or WCIPEG) within a specific point range
+ - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, Leetcode, CSES, or Szkopuł
+ - `$random <online-judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, Leetcode, CSES, or Szkopuł)
+ - `$random <online-judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, or AtCoder) with a specific number of points
+ - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, or AtCoder) within a specific point range
 
 > *`$random` can also be called using `$r`*
 
