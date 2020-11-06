@@ -49,7 +49,7 @@ Finally, go back to your direct message and validate that you have sent the subm
 
 ## Using the bot
 
-Now, go back to the server and try out the random command. This will get you any problem from DMOJ, Codeforces, AtCoder, WCIPEG, CSES, or Szkopuł!
+Now, go back to the server and try out the random command. This will get you any problem from DMOJ, Codeforces, AtCoder, Leetcode, CSES, or Szkopuł!
 
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/random.png)
 
