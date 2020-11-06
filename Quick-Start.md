@@ -55,7 +55,9 @@ Now, go back to the server and try out the random command. This will get you any
 
 Use parameters to filter for certain types of problems!
 
-![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/random_params.png)
+![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/random_params1.png)
+![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/random_params2.png)
+![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/random_params3.png)
 
 If you logged in, you can use the togglerepeat command to get only problems that you have not completed (DMOJ and Codeforces only).
 
