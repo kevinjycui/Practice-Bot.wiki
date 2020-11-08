@@ -19,9 +19,9 @@ Go to [https://dmoj.ca/edit/profile/](https://dmoj.ca/edit/profile/) and find th
 
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/dmoj_api.png)
 
-> _For your security, Practice Bot will NOT save your token, and it may be lost when the bot's cache is reset. However, once you log in once, your Discord is linked to your DMOJ account, and you will only need to log in again to submit problems. Besides submitting to problems on DMOJ, logging in allows you to find problems that you haven't solved yet, automatically assigns you a role based on your DMOJ rating, and allows others to easily find your DMOJ account._
+> _For your security, Practice Bot will NOT save your token, and it may be lost when the bot's cache is reset. However, once you log in once, your Discord is linked to your DMOJ account, and you will only need to use the connect command again to submit problems. Once you link your account once, you will be able to find problems that you haven't solved yet, be automatically assigned roles based on your DMOJ rating, and allow others to easily find your DMOJ account._
 
-Using your API token, send the following command to the bot **through a direct message** ([ensure direct messaging is allowed](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#enable-direct-messaging-for-authentication)). You can delete this message once you've logged in for your security. Once this is complete, the bot will ask you to add a token to your profile as an added security measure. 
+Using your API token, send the following command to the bot **through a direct message** ([ensure direct messaging is allowed](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start#enable-direct-messaging-for-authentication)). You can delete this message once you've logged in for your security. Once this is complete, the bot will ask you to add a token to your profile as an added security measure. NOTE THAT THIS TOKEN IS DIFFERENT FROM YOUR API TOKEN. 
 
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/cn_dmoj1.png)
 
