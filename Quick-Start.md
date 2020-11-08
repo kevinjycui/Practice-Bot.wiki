@@ -59,9 +59,13 @@ Use parameters to filter for certain types of problems!
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/random_params2.png)
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/random_params3.png)
 
-If you logged in, you can use the togglerepeat command to get only problems that you have not completed (DMOJ and Codeforces only).
+If you logged in, you can use the `togglerepeat` command to get only problems that you have not completed (DMOJ and Codeforces only).
 
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/togglerepeat.png)
+
+If you logged in, you can also use the `togglesuggest` command to get suggested problems based on problems you've solved (DMOJ and Codeforces only).
+
+![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/togglesuggest.png)
 
 Try submitting to a problem (DMOJ only).
 
