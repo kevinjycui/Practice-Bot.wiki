@@ -15,11 +15,13 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
 
 > *`$togglejoin` can also be called using `$tj`*
 
-## Online Judge (DMOJ, Codeforces, AtCoder, Leetcode, CSES, Szkopuł integration)
+## Online Judge (AtCoder/CodeChef/Codeforces/CSES/DMOJ/Leetcode/Szkopuł/WCIPEG integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG has be discontinued as [PEG Judge shut down at the end of July 2020](https://wcipeg.com/announcement/9383)
 
- - `$oj <online-judge>` Gets status information about an online judge (DMOJ, Codeforces, AtCoder, Leetcode, CSES, or Szkopuł)
+ - `$oj` Get status information about all online judges
+
+ - `$oj <online-judge>` Gets status information about a specific online judge (AtCoder/CodeChef/Codeforces/CSES/DMOJ/Leetcode/Szkopuł/WCIPEG)
 
 ### Authentication
 
@@ -53,10 +55,11 @@ Authentication commands are limited to direct messaging only for security reason
 
 > *`$submit` can also be called using `$s`*
 
- - `$random` Gets a random problem from DMOJ, Codeforces, AtCoder, Leetcode, CSES, or Szkopuł
- - `$random <online-judge>` Gets a random problem from a specific online judge (DMOJ, Codeforces, AtCoder, Leetcode, CSES, or Szkopuł)
- - `$random <online-judge> <points>` Gets a random problem from a specific online judge (DMOJ, Codeforces, or AtCoder) with a specific number of points
- - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (DMOJ, Codeforces, or AtCoder) within a specific point range
+ - `$random` Gets a random problem from AtCoder, CodeChef, Codeforces, CSES, DMOJ, Leetcode, or Szkopuł
+ - `$random <online-judge>` Gets a random problem from a specific online judge (AtCoder, CodeChef, Codeforces, CSES, DMOJ, Leetcode, or Szkopuł)
+ - `$random <online-judge> <points>` Gets a random problem from a specific online judge (AtCoder, Codeforces, or DMOJ) with a specific number of points
+ - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (AtCoder, Codeforces, or DMOJ) within a specific point range
+ - `$random codechef <difficulty>` Gets a random problem from CodeChef with a specific difficulty (school, easy, medium, hard, challenge, extcontest)
 
 > *`$random` can also be called using `$r`*
 
@@ -79,10 +82,10 @@ Authentication commands are limited to direct messaging only for security reason
  - `$sub <#channel>` Subscribes a channel to contest notifications, leave channel blank to sub current channel (requires Manage Channels permission)
  - `$subs` Checks channels subscribed to contest notifications in a server
  - `$unsub <#channel>` Unsubscribes a channel to contest notifications, leave channel blank to unsub current channel (requires Manage Channels permission)
- - `$contests` Gets a random upcoming contest from DMOJ, Codeforces, or AtCoder
- - `$contests <#>` Gets a number of random upcoming contests from DMOJ, Codeforces, or AtCoder
- - `$contests all` Gets all upcoming contests from DMOJ, Codeforces, and AtCoder
- - `$contests <online-judge>` Gets all upcoming contests from either DMOJ, Codeforces, or AtCoder
+ - `$contests` Gets a random upcoming contest from AtCoder, CodeChef, Codeforces, or DMOJ
+ - `$contests <#>` Gets a number of random upcoming contests from AtCoder, CodeChef, Codeforces, or DMOJ
+ - `$contests all` Gets all upcoming contests from AtCoder, CodeChef, Codeforces, and DMOJ
+ - `$contests <online-judge>` Gets all upcoming contests from either AtCoder, CodeChef, Codeforces, or DMOJ
 
 > *`$contests` can also be called using `$c`*
 
