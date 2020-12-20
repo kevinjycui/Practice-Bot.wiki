@@ -24,12 +24,19 @@ Notice: Starting from July 31, 2020 support for WCIPEG has be discontinued as [P
  - `$oj <online-judge>` Gets status information about a specific online judge (AtCoder/CodeChef/Codeforces/CSES/DMOJ/Leetcode/Szkopuł/WCIPEG)
 
 > AtCoder can be referred to as `atcoder`, `at`, or `ac`
+
 > CodeChef can be referred to as `codechef` or `cc`
+
 > Codeforces can be referred to as `codeforces` or `cf`
+
 > CSES can be referred to as `cses`
+
 > DMOJ can be referred to as `dmoj`
+
 > Leetcode can be referred to as `leetcode` or `lc`
+
 > Szkopuł can be referred to as `szkopuł` or `szkopul`
+
 > WCIPEG can be reffered to as `wcipeg` or `peg` *deprecated
 
 ### Authentication
