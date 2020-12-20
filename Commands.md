@@ -23,6 +23,15 @@ Notice: Starting from July 31, 2020 support for WCIPEG has be discontinued as [P
 
  - `$oj <online-judge>` Gets status information about a specific online judge (AtCoder/CodeChef/Codeforces/CSES/DMOJ/Leetcode/Szkopuł/WCIPEG)
 
+> AtCoder can be referred to as `atcoder`, `at`, or `ac`
+> CodeChef can be referred to as `codechef` or `cc`
+> Codeforces can be referred to as `codeforces` or `cf`
+> CSES can be referred to as `cses`
+> DMOJ can be referred to as `dmoj`
+> Leetcode can be referred to as `leetcode` or `lc`
+> Szkopuł can be referred to as `szkopuł` or `szkopul`
+> WCIPEG can be reffered to as `wcipeg` or `peg` *deprecated
+
 ### Authentication
 
 Authentication commands are limited to direct messaging only for security reasons
@@ -92,6 +101,7 @@ Authentication commands are limited to direct messaging only for security reason
  ## Programming
  - `$run <language> <stdin> <script>` Runs a script in one of 72 languages! (200 calls allowed daily for everyone)
  - `$whatis <query>` Searches for something on WCIPEG Wiki or Wikipedia
+
  ## Fun
  - `$motivation` Sends you some (emotional) support 😊
  - `$tea <@user>` Sends a user a cup of tea (a pointless point system)
