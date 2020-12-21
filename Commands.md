@@ -71,11 +71,10 @@ Authentication commands are limited to direct messaging only for security reason
 
 > *`$submit` can also be called using `$s`*
 
- - `$random` Gets a random problem from AtCoder, CodeChef, Codeforces, CSES, DMOJ, Leetcode, or Szkopuł
- - `$random <online-judge>` Gets a random problem from a specific online judge (AtCoder, CodeChef, Codeforces, CSES, DMOJ, Leetcode, or Szkopuł)
+ - `$random` Gets a random problem from AtCoder, Codeforces, CSES, DMOJ, Leetcode, or Szkopuł
+ - `$random <online-judge>` Gets a random problem from a specific online judge (AtCoder, Codeforces, CSES, DMOJ, Leetcode, or Szkopuł)
  - `$random <online-judge> <points>` Gets a random problem from a specific online judge (AtCoder, Codeforces, or DMOJ) with a specific number of points
  - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (AtCoder, Codeforces, or DMOJ) within a specific point range
- - `$random codechef <difficulty>` Gets a random problem from CodeChef with a specific difficulty (school, easy, medium, hard, challenge, extcontest)
 
 > *`$random` can also be called using `$r`*
 
