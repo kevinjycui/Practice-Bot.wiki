@@ -27,13 +27,17 @@ Notice: Starting from July 31, 2020 support for WCIPEG has be discontinued as [P
 
 > Codeforces can be referred to as `codeforces` or `cf`
 
+> CodeChef can be referred to as `codechef`, `chef`, or `cc`
+
 > CSES can be referred to as `cses`
 
 > DMOJ can be referred to as `dmoj`
 
-> Leetcode can be referred to as `leetcode` or `lc`
+> Leetcode can be referred to as `leetcode`, `leet`, or `lc`
 
 > Szkopuł can be referred to as `szkopuł` or `szkopul`
+
+> TopCoder can be referred to as `topcoder`, `top`, or `tc`
 
 > WCIPEG can be reffered to as `wcipeg` or `peg` *deprecated
 
@@ -95,10 +99,10 @@ Authentication commands are limited to direct messaging only for security reason
  - `$sub <#channel>` Subscribes a channel to contest notifications, leave channel blank to sub current channel (requires Manage Channels permission)
  - `$subs` Checks channels subscribed to contest notifications in a server
  - `$unsub <#channel>` Unsubscribes a channel to contest notifications, leave channel blank to unsub current channel (requires Manage Channels permission)
- - `$contests` Gets a random upcoming contest from AtCoder, Codeforces, or DMOJ
- - `$contests <#>` Gets a number of random upcoming contests from AtCoder, Codeforces, or DMOJ
- - `$contests all` Gets all upcoming contests from AtCoder, Codeforces, and DMOJ
- - `$contests <online-judge>` Gets all upcoming contests from either AtCoder, Codeforces, or DMOJ
+ - `$contests` Gets a random upcoming contest from AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, or TopCoder
+ - `$contests <#>` Gets a number of random upcoming contests from AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, or TopCoder
+ - `$contests all` Gets all upcoming contests from AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, and TopCoder
+ - `$contests <online-judge>` Gets all upcoming contests from a specific online judge (AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, or TopCoder)
 
 > *`$contests` can also be called using `$c`*
 
