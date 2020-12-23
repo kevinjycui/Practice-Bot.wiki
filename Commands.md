@@ -15,13 +15,13 @@ See the [moderation guide](https://github.com/kevinjycui/Practice-Bot/wiki/Moder
 
 > *`$togglejoin` can also be called using `$tj`*
 
-## Online Judge (AtCoder/Codeforces/CSES/DMOJ/Leetcode/Szkopuł/WCIPEG integration)
+## Online Judge (AtCoder/Codeforces/CSES/DMOJ/LeetCode/Szkopuł/WCIPEG integration)
 
 Notice: Starting from July 31, 2020 support for WCIPEG has be discontinued as [PEG Judge shut down at the end of July 2020](https://wcipeg.com/announcement/9383)
 
  - `$oj` Get status information about all online judges
 
- - `$oj <online-judge>` Gets status information about a specific online judge (AtCoder/Codeforces/CSES/DMOJ/Leetcode/Szkopuł/WCIPEG)
+ - `$oj <online-judge>` Gets status information about a specific online judge (AtCoder/Codeforces/CSES/DMOJ/LeetCode/Szkopuł/WCIPEG)
 
 > AtCoder can be referred to as `atcoder`, `at`, or `ac`
 
@@ -33,7 +33,7 @@ Notice: Starting from July 31, 2020 support for WCIPEG has be discontinued as [P
 
 > DMOJ can be referred to as `dmoj`
 
-> Leetcode can be referred to as `leetcode`, `leet`, or `lc`
+> LeetCode can be referred to as `leetcode`, `leet`, or `lc`
 
 > Szkopuł can be referred to as `szkopuł` or `szkopul`
 
@@ -73,8 +73,8 @@ Authentication commands are limited to direct messaging only for security reason
 
 > *`$submit` can also be called using `$s`*
 
- - `$random` Gets a random problem from AtCoder, Codeforces, CSES, DMOJ, Leetcode, or Szkopuł
- - `$random <online-judge>` Gets a random problem from a specific online judge (AtCoder, Codeforces, CSES, DMOJ, Leetcode, or Szkopuł)
+ - `$random` Gets a random problem from AtCoder, Codeforces, CSES, DMOJ, LeetCode, or Szkopuł
+ - `$random <online-judge>` Gets a random problem from a specific online judge (AtCoder, Codeforces, CSES, DMOJ, LeetCode, or Szkopuł)
  - `$random <online-judge> <points>` Gets a random problem from a specific online judge (AtCoder, Codeforces, or DMOJ) with a specific number of points
  - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (AtCoder, Codeforces, or DMOJ) within a specific point range
 
