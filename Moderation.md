@@ -8,7 +8,7 @@ Furthermore, you may want to set up one or more contest notification channels. S
 
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/sub.png)
 
-Contest notifications will look like this, whenever a new contest on DMOJ, Codeforces, or AtCoder is announced:
+Contest notifications will look like this, whenever a new contest on AtCoder, CodeChef, Codeforces, DMOJ, Leetcode, or TopCoder is announced:
 
 ![](https://raw.githubusercontent.com/kevinjycui/Practice-Bot/master/static/contest.png)
 
