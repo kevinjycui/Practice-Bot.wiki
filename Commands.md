@@ -96,9 +96,11 @@ Authentication commands are limited to direct messaging only for security reason
 > *`$setsync` can also be called using `$ss`*
 
 ### Contests
- - `$sub <#channel>` Subscribes a channel to contest notifications, leave channel blank to sub current channel (requires Manage Channels permission)
+ - `$sub <#channel>` Subscribes a channel to all contest notifications, leave channel blank to sub current channel (requires Manage Channels permission)
+ - `$sub <#channel> <online judges separated by space>` Subscribes a channel to selected contest notifications out of AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, and TopCoder (requires Manage Channels permission)
  - `$subs` Checks channels subscribed to contest notifications in a server
- - `$unsub <#channel>` Unsubscribes a channel to contest notifications, leave channel blank to unsub current channel (requires Manage Channels permission)
+ - `$unsub <#channel>` Unsubscribes a channel to all contest notifications, leave channel blank to unsub current channel (requires Manage Channels permission)
+ - `$unsub <#channel> <online judges separated by space>` Unsubscribes a channel to selected contest notifications out of AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, and TopCoder (requires Manage Channels permission)
  - `$contests` Gets a random upcoming contest from AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, or TopCoder
  - `$contests <#>` Gets a number of random upcoming contests from AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, or TopCoder
  - `$contests all` Gets all upcoming contests from AtCoder, CodeChef, Codeforces, DMOJ, LeetCode, and TopCoder
