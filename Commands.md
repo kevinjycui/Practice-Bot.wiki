@@ -75,8 +75,8 @@ Authentication commands are limited to direct messaging only for security reason
 
  - `$random` Gets a random problem from AtCoder, Codeforces, CSES, DMOJ, LeetCode, or Szkopuł
  - `$random <online-judge>` Gets a random problem from a specific online judge (AtCoder, Codeforces, CSES, DMOJ, LeetCode, or Szkopuł)
- - `$random <online-judge> <points>` Gets a random problem from a specific online judge (AtCoder, Codeforces, or DMOJ) with a specific number of points
- - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (AtCoder, Codeforces, or DMOJ) within a specific point range
+ - `$random <online-judge> <points>` Gets a random problem from a specific online judge (AtCoder, Codeforces, DMOJ, or LeetCode) with a specific number of points (refers to points for AtCoder and DMOJ, rating for Codeforces, and difficulty level for LeetCode)
+ - `$random <online-judge> <minimum> <maximum>` Gets a random problem from a specific online judge (AtCoder, Codeforces, DMOJ, or LeetCode) within a specific point range (refers to points for AtCoder and DMOJ, rating for Codeforces, and difficulty level for LeetCode)
 
 > *`$random` can also be called using `$r`*
 
